@@ -1,0 +1,39 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]serSettings/
+[Mm]emoryCaptures/
+
+# Unity build outputs
+[Bb]uild/
+[Bb]uilds/
+
+# IDE files
+.vs/
+.idea/
+*.csproj
+*.sln
+*.user
+*.suo
+
+# macOS files
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
+*.save
+
+# Unity generated files
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Application builds
+*.app/
